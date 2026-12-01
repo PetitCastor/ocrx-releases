@@ -69,7 +69,7 @@ not download.
 
 Windows may then show a Microsoft Defender SmartScreen warning. Choose **More info**, confirm the
 publisher shows **Unknown publisher**, and choose **Run anyway** only if the file came from this
-repository and its checksum matched. Full instructions are at [ocrx.org/docs](https://ocrx.org/docs).
+repository and its checksum matched.
 
 ## Upgrading from before 2.0
 
